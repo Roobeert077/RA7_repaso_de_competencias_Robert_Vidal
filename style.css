@@ -1,0 +1,187 @@
+body {
+  background-color: #eef6f3;
+}
+
+.cabecera {
+  color: white;
+  background-color: #0f3d3e;
+}
+
+.btn-primary {
+  background-color: #0f766e;
+  border-color: #0f766e;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #0b5f59;
+  border-color: #0b5f59;
+}
+
+.intro,
+.extra {
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #c9ddd8;
+  border-radius: 0.5rem;
+}
+
+.grid-temas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1rem;
+}
+
+.cuadrado-tema {
+  min-height: 150px;
+  padding: 1rem;
+  text-align: left;
+  background-color: #ffffff;
+  border: 1px solid #c9ddd8;
+  border-radius: 0.5rem;
+}
+
+.cuadrado-tema:hover {
+  background-color: #f2faf7;
+}
+
+.numero-tema {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.25rem 0.55rem;
+  color: white;
+  background-color: #0f766e;
+  border-radius: 0.35rem;
+  font-weight: bold;
+}
+
+.cuadrado-tema h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.cuadrado-tema p {
+  margin: 0.5rem 0 0;
+  color: #52706b;
+  font-size: 0.95rem;
+}
+
+pre {
+  padding: 1rem;
+  color: #eefbf7;
+  background-color: #123434;
+  border-radius: 0.4rem;
+  overflow-x: auto;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.bloque-modal {
+  margin-bottom: 1rem;
+}
+
+.practica {
+  padding: 1rem;
+  background-color: #f6fbf9;
+  border: 1px solid #c9ddd8;
+  border-radius: 0.4rem;
+}
+
+.ejemplo-visual {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #f6fbf9;
+  border: 1px solid #c9ddd8;
+  border-radius: 0.4rem;
+}
+
+.resultado {
+  margin: 0.75rem 0 0;
+  padding: 0.75rem;
+  background-color: #e1efeb;
+  border-radius: 0.4rem;
+}
+
+.correcto {
+  color: #0f5132;
+  background-color: #d1e7dd;
+}
+
+.incorrecto {
+  color: #842029;
+  background-color: #f8d7da;
+}
+
+.dado {
+  display: inline-block;
+  min-width: 3rem;
+  margin-left: 0.75rem;
+  padding: 0.45rem 0.75rem;
+  text-align: center;
+  font-weight: bold;
+  background-color: #f4c95d;
+  border-radius: 0.4rem;
+}
+
+.dato-demo {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  padding: 0.65rem;
+  background-color: white;
+  border: 1px solid #c9ddd8;
+  border-radius: 0.4rem;
+}
+
+.dato-demo small {
+  padding: 0.2rem 0.45rem;
+  color: white;
+  background-color: #0f766e;
+  border-radius: 0.35rem;
+}
+
+.barra-nota {
+  height: 18px;
+  margin-top: 0.75rem;
+  background-color: #d8e8e3;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barra-nota div {
+  width: 0;
+  height: 100%;
+  background-color: #0f766e;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.chips span {
+  padding: 0.35rem 0.6rem;
+  background-color: #dff3ee;
+  border: 1px solid #9ccdc2;
+  border-radius: 999px;
+}
+
+.click-cajas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.click-cajas span {
+  width: 24px;
+  height: 24px;
+  background-color: #0f766e;
+  border-radius: 0.25rem;
+}

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de repaso JavaScript</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="container py-4">
+      <h1>Panel de repaso de JavaScript</h1>
+      <p class="mb-0">Pulsa en cada cuadrado para abrir una ventana de repaso.</p>
+    </div>
+  </header>
+
+  <main class="container my-4">
+    <section class="intro mb-4">
+      <h2>Temas del examen</h2>
+      <p class="mb-0">Todos los apartados están separados para estudiar poco a poco.</p>
+    </section>
+
+    <section class="grid-temas" aria-label="Cuadrados de repaso">
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalVariables"><span class="numero-tema">01</span><h3>Variables y tipos</h3><p>Guardar datos y tipos.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalOperadores"><span class="numero-tema">02</span><h3>Operadores</h3><p>Calcular y comparar.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalCondicionales"><span class="numero-tema">03</span><h3>Condicionales</h3><p>Tomar decisiones.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalBucles"><span class="numero-tema">04</span><h3>Bucles</h3><p>Repetir código.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalArrays"><span class="numero-tema">05</span><h3>Arrays</h3><p>Listas de datos.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalFunciones"><span class="numero-tema">06</span><h3>Funciones</h3><p>Reutilizar código.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalDom"><span class="numero-tema">07</span><h3>DOM</h3><p>Cambiar el HTML.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalEventos"><span class="numero-tema">08</span><h3>Eventos</h3><p>Responder a acciones.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalMath"><span class="numero-tema">09</span><h3>Math</h3><p>Números y azar.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalStrings"><span class="numero-tema">10</span><h3>Strings</h3><p>Trabajar texto.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalFechas"><span class="numero-tema">11</span><h3>Fechas</h3><p>Usar Date.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalFormularios"><span class="numero-tema">12</span><h3>Formularios</h3><p>Validar datos.</p></button>
+      <button class="cuadrado-tema" data-bs-toggle="modal" data-bs-target="#modalErrores"><span class="numero-tema">13</span><h3>Errores típicos</h3><p>Fallos comunes.</p></button>
+    </section>
+
+    <section class="extra mt-4">
+      <h2>Resumen rápido</h2>
+      <ul class="mb-0">
+        <li>Variables guardan datos.</li>
+        <li>Condicionales deciden qué camino sigue el código.</li>
+        <li>Bucles repiten instrucciones.</li>
+        <li>Arrays guardan listas.</li>
+        <li>DOM y eventos conectan JavaScript con la página.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white py-3">
+    <div class="container">
+      <span>Repaso JavaScript</span>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="modalVariables" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Variables y tipos</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Una variable sirve para guardar un dato y usarlo más adelante. Puede guardar texto, números, booleanos, listas u otros valores.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let nombre = "Ana";
+let edad = 17;
+let aprobado = true;
+
+console.log(typeof nombre);
+console.log(typeof edad);
+console.log(typeof aprobado);</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Se crean tres variables y se usa <code>typeof</code> para saber el tipo de dato de cada una.</p>
+        <div class="ejemplo-visual">
+          <h3>Ejemplo visual</h3>
+          <div class="dato-demo"><strong>nombre</strong><span>"Ana"</span><small>string</small></div>
+          <div class="dato-demo"><strong>edad</strong><span>17</span><small>number</small></div>
+          <div class="dato-demo"><strong>aprobado</strong><span>true</span><small>boolean</small></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalOperadores" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Operadores</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Los operadores sirven para hacer cálculos, comparar valores o unir condiciones. Por ejemplo: <code>+</code>, <code>-</code>, <code>*</code>, <code>===</code> y <code>&amp;&amp;</code>.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let precio = 20;
+let descuento = 5;
+let total = precio - descuento;
+
+console.log(total &gt; 10);</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Se calcula el precio final y luego se comprueba si es mayor que 10.</p>
+        <div class="ejemplo-visual">
+          <h3>Ejemplo visual</h3>
+          <p class="mb-1">Precio: 20</p>
+          <p class="mb-1">Descuento: 5</p>
+          <p class="resultado mb-0">Total: 15. ¿Es mayor que 10? Sí.</p>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalCondicionales" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Condicionales</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Los condicionales permiten ejecutar un código u otro según una condición. Son útiles para tomar decisiones.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let nota = 7;
+
+if (nota &gt;= 5) {
+  console.log("Aprobado");
+} else {
+  console.log("Suspendido");
+}</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Si la nota es 5 o más, aparece aprobado. Si es menor que 5, aparece suspendido.</p>
+        <div class="practica">
+          <h3>Práctica</h3>
+          <input class="form-control" id="notaInput" type="number" min="0" max="10" placeholder="Escribe una nota">
+          <button class="btn btn-primary mt-2" id="notaBtn" type="button">Comprobar</button>
+          <p class="resultado" id="notaResultado">Resultado pendiente.</p>
+          <div class="barra-nota"><div id="barraNota"></div></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalBucles" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Bucles</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Un bucle repite instrucciones varias veces. Sirve para no escribir el mismo código una y otra vez.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>for (let i = 1; i &lt;= 5; i++) {
+  console.log("Vuelta " + i);
+}</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>El bucle empieza en 1, se repite hasta 5 y muestra un mensaje en cada vuelta.</p>
+        <div class="ejemplo-visual">
+          <h3>Ejemplo visual</h3>
+          <button class="btn btn-primary" id="bucleBtn" type="button">Ver vueltas</button>
+          <div class="chips" id="bucleResultado"></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalArrays" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Arrays</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Un array es una lista de datos. Sirve para guardar varios valores relacionados en una sola variable.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let frutas = ["manzana", "pera", "plátano"];
+
+frutas.push("uva");
+console.log(frutas[0]);
+console.log(frutas.length);</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Se crea una lista, se añade una fruta y se consulta el primer elemento y la cantidad de elementos.</p>
+        <div class="practica">
+          <h3>Práctica</h3>
+          <input class="form-control" id="arrayInput" type="text" placeholder="Añade un tema">
+          <button class="btn btn-primary mt-2" id="arrayBtn" type="button">Añadir</button>
+          <ul id="arrayLista" class="mt-3 mb-0"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="chips" id="arrayChips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalFunciones" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Funciones</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Una función guarda un bloque de código para poder reutilizarlo. Puede recibir datos y devolver un resultado.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>function saludar(nombre) {
+  return "Hola, " + nombre;
+}
+
+console.log(saludar("Lucía"));</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>La función recibe un nombre y devuelve un saludo usando ese nombre.</p>
+        <div class="ejemplo-visual">
+          <h3>Ejemplo visual</h3>
+          <input class="form-control" id="funcionInput" type="text" placeholder="Escribe un nombre">
+          <button class="btn btn-primary mt-2" id="funcionBtn" type="button">Saludar</button>
+          <p class="resultado" id="funcionResultado">Aquí se verá el saludo.</p>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalDom" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">DOM</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>El DOM permite que JavaScript acceda a los elementos del HTML y los cambie. Esto sirve para modificar una página sin recargarla.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let titulo = document.querySelector("h1");
+titulo.textContent = "Título cambiado";</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Se selecciona el primer <code>h1</code> y se cambia su texto con <code>textContent</code>.</p>
+        <div class="practica">
+          <h3>Práctica</h3>
+          <p class="resultado" id="domTexto">Este texto cambiará con JavaScript.</p>
+          <button class="btn btn-primary" id="domBtn" type="button">Cambiar texto</button>
+          <button class="btn btn-outline-primary ms-2" id="domColorBtn" type="button">Cambiar color</button>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalEventos" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Eventos</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Un evento es algo que ocurre en la página, como un clic, escribir o enviar un formulario. JavaScript puede reaccionar a esos eventos.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>boton.addEventListener("click", function() {
+  console.log("Has hecho clic");
+});</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>El código espera un clic en un botón y ejecuta una función cuando ocurre.</p>
+        <div class="practica">
+          <h3>Práctica</h3>
+          <button class="btn btn-primary" id="clickBtn" type="button">Haz clic</button>
+          <p class="resultado" id="clickResultado">Clics: 0</p>
+          <div class="click-cajas" id="clickCajas"></div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalMath" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Math</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p><code>Math</code> incluye funciones matemáticas ya preparadas. Sirve para redondear, sacar números aleatorios y hacer cálculos.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let dado = Math.floor(Math.random() * 6) + 1;
+
+console.log(dado);</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Se genera un número aleatorio y se transforma en un número del 1 al 6.</p>
+        <div class="practica">
+          <h3>Práctica</h3>
+          <button class="btn btn-primary" id="dadoBtn" type="button">Tirar dado</button>
+          <span class="dado" id="dadoResultado">-</span>
+          <p class="resultado" id="dadoMensaje">Pulsa para generar un número.</p>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalStrings" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Strings</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Un string es una cadena de texto. JavaScript permite contar sus caracteres, ponerlo en mayúsculas o buscar palabras dentro.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let frase = "JavaScript es útil";
+
+console.log(frase.length);
+console.log(frase.toUpperCase());
+console.log(frase.includes("útil"));</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Se mira la longitud de la frase, se pasa a mayúsculas y se comprueba si contiene una palabra.</p>
+        <div class="ejemplo-visual">
+          <h3>Ejemplo visual</h3>
+          <input class="form-control" id="stringInput" type="text" placeholder="Escribe una frase">
+          <button class="btn btn-primary mt-2" id="stringBtn" type="button">Analizar</button>
+          <p class="resultado" id="stringResultado">Aquí saldrá el análisis.</p>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalFechas" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Fechas</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Las fechas se trabajan con <code>Date</code>. Sirve para obtener el día actual, el mes, el año o comparar fechas.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let hoy = new Date();
+
+console.log(hoy.getFullYear());
+console.log(hoy.getMonth() + 1);
+console.log(hoy.getDate());</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Se crea una fecha actual y se sacan el año, el mes y el día.</p>
+        <div class="ejemplo-visual">
+          <h3>Ejemplo visual</h3>
+          <button class="btn btn-primary" id="fechaBtn" type="button">Mostrar fecha de hoy</button>
+          <p class="resultado" id="fechaResultado">Pulsa el botón para ver la fecha.</p>
+        </div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalFormularios" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Formularios</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Un formulario recoge datos del usuario. Con JavaScript se pueden comprobar antes de enviarlos.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>formulario.addEventListener("submit", function(event) {
+  event.preventDefault();
+  console.log("Formulario revisado");
+});</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p><code>preventDefault()</code> evita que el formulario se envíe automáticamente mientras se revisan los datos.</p>
+        <form class="practica" id="formulario" novalidate>
+          <h3>Práctica</h3>
+          <input class="form-control mb-2" id="nombreInput" type="text" placeholder="Nombre">
+          <input class="form-control mb-2" id="emailInput" type="email" placeholder="Correo">
+          <button class="btn btn-primary" type="submit">Validar</button>
+          <p class="resultado" id="formResultado">Completa los campos.</p>
+        </form>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="modal fade" id="modalErrores" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title h4">Errores típicos</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body">
+        <h3>Explicación</h3>
+        <p>Los errores son normales al programar. Lo importante es leer la consola y revisar nombres, comillas, paréntesis, llaves y tipos de datos.</p>
+        <h3>Ejemplo de código</h3>
+        <pre><code>let numero = "5";
+
+console.log(numero + 2);        // "52"
+console.log(Number(numero) + 2); // 7</code></pre>
+        <h3>Explicación del ejemplo</h3>
+        <p>Primero se junta texto con número y sale "52". Después se convierte a número y la suma da 7.</p>
+      </div>
+    </div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
